@@ -1,0 +1,15 @@
+body{
+    background: red;
+}
+.sectionstyle{
+    float: left;
+    margin-left: 5px;
+    width: 50%;
+}
+.imagetik{
+    width: 100px;
+    height: auto;
+}
+.footer{
+    clear: both;
+}
